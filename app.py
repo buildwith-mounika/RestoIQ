@@ -70,7 +70,7 @@ with logo_col:
                 display:flex;
                 align-items:center;
                 justify-content:center;
-                color:white;
+                color:white; 
                 font-size:28px;
                 font-weight:900;
                 font-family:Poppins,sans-serif;
@@ -92,7 +92,7 @@ with nav_col:
         [
             "Home",
             "Predict Rating",
-            "Explore",
+            "Explore Restaurants",
             "City Insights",
             "History"
         ],
