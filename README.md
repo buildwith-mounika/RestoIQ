@@ -74,7 +74,7 @@ RestoIQ/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/RestoIQ.git
+git clone https://github.com/buildwith-mounika/RestoIQ.git
 ```
 
 ### 2. Navigate to the Project Folder
@@ -124,7 +124,7 @@ The main objective of RestoIQ is to demonstrate how Machine Learning can be used
 
 B.Sc Computer Science | MCA
 
-GitHub: https://github.com/YOUR_USERNAME
+GitHub: https://github.com/buildwith-mounika
 
 ---
 
