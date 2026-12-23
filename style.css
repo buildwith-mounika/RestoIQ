@@ -1,0 +1,299 @@
+
+/* =====================================
+   RESTOIQ - PROFESSIONAL LIGHT THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+/* MAIN BACKGROUND */
+
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #E9DDFB 0%,
+        #DCEBFA 50%,
+        #D9F2E8 100%
+    ) !important;
+
+    color: #39334D;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* REMOVE DEFAULT BACKGROUND */
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: transparent !important;
+}
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* MAIN CONTENT */
+
+.block-container {
+    padding-top: 1.5rem;
+    padding-bottom: 3rem;
+    max-width: 1300px;
+}
+
+/* HEADINGS */
+
+h1, h2, h3, h4 {
+    font-family: 'Poppins', sans-serif !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    color: #65449A !important;
+    font-size: 44px !important;
+}
+
+h2 {
+    color: #7154A6 !important;
+    font-size: 32px !important;
+}
+
+h3 {
+    color: #52749C !important;
+    font-size: 24px !important;
+}
+
+h4 {
+    color: #438C82 !important;
+    font-size: 20px !important;
+}
+
+/* TEXT */
+
+p, label, span {
+    font-family: 'Poppins', sans-serif;
+}
+
+p {
+    color: #5E5870;
+}
+
+label {
+    color: #51476B !important;
+}
+
+/* TOP NAVIGATION */
+
+div[data-testid="stHorizontalBlock"]:has(div[data-testid="stRadio"]) {
+    background: linear-gradient(
+        100deg,
+        #E5D8FA,
+        #D6E8FA,
+        #D5F0E8
+    );
+
+    padding: 13px 18px;
+    border-radius: 18px;
+
+    border: 1px solid #D6D5EC;
+
+    box-shadow: 0 5px 18px rgba(90, 75, 130, 0.10);
+}
+
+/* BRAND NAME */
+
+div[data-testid="stHorizontalBlock"] h2 {
+    color: #65449A !important;
+    font-weight: 900 !important;
+}
+
+/* NAVIGATION OPTIONS */
+
+div[role="radiogroup"] {
+    gap: 8px;
+}
+
+div[role="radiogroup"] label {
+    background: rgba(255,255,255,0.65) !important;
+    border: 1px solid #D8D0EA !important;
+    border-radius: 12px !important;
+    padding: 9px 13px !important;
+    color: #51446E !important;
+}
+
+/* SELECTED NAVIGATION */
+
+div[role="radiogroup"] label:has(input:checked) {
+    background: #7956B5 !important;
+    border-color: #7956B5 !important;
+    color: #ffffff !important;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #D9C8F5,
+        #C9DDF7,
+        #C5EAE0
+    );
+
+    padding: 48px 38px;
+    border-radius: 22px;
+
+    margin-top: 20px;
+    margin-bottom: 28px;
+
+    border: 1px solid rgba(255,255,255,0.8);
+
+    box-shadow: 0 10px 25px rgba(90, 75, 130, 0.12);
+}
+
+.hero h1 {
+    color: #503477 !important;
+    font-size: 42px !important;
+}
+
+.hero p {
+    color: #51466B !important;
+    font-size: 17px;
+}
+
+/* METRIC CARDS */
+
+div[data-testid="stMetric"] {
+    background: linear-gradient(
+        135deg,
+        #F1E9FC,
+        #E1EDFC
+    ) !important;
+
+    padding: 23px;
+    border-radius: 18px;
+
+    border: 1px solid #D9CDED;
+
+    box-shadow: 0 5px 16px rgba(90, 75, 130, 0.08);
+}
+
+div[data-testid="stMetric"] label {
+    color: #7659A2 !important;
+    font-weight: 600 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #503477 !important;
+    font-weight: 800 !important;
+}
+
+/* FEATURE CARDS */
+
+div[data-testid="stVerticalBlockBorderWrapper"] {
+    background: rgba(255,255,255,0.58) !important;
+
+    border: 1px solid #D9D6EA !important;
+    border-radius: 18px !important;
+
+    padding: 10px;
+
+    box-shadow: 0 5px 16px rgba(90, 75, 130, 0.07);
+}
+
+/* BUTTONS */
+
+div.stButton > button {
+    background: linear-gradient(
+        100deg,
+        #8B69C4,
+        #668EC9
+    ) !important;
+
+    color: white !important;
+
+    border: none !important;
+    border-radius: 12px !important;
+
+    padding: 11px 22px;
+    font-weight: 700 !important;
+
+    box-shadow: 0 4px 12px rgba(100, 85, 160, 0.15);
+
+    transition: 0.3s;
+}
+
+div.stButton > button p {
+    color: white !important;
+}
+
+div.stButton > button:hover {
+    background: linear-gradient(
+        100deg,
+        #7551B2,
+        #4778B9
+    ) !important;
+
+    transform: translateY(-2px);
+}
+
+/* INPUT FIELDS */
+
+div[data-baseweb="select"] > div,
+div[data-baseweb="input"] > div {
+    background-color: #F9F7FD !important;
+    border: 1px solid #D6CBEA !important;
+    border-radius: 10px !important;
+}
+
+.stTextInput input,
+.stNumberInput input {
+    background-color: #F9F7FD !important;
+    color: #39334D !important;
+}
+
+/* DATAFRAME / TABLE */
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid #D9D2E9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* IMAGES */
+
+.stImage img {
+    border-radius: 18px;
+}
+
+/* DIVIDERS */
+
+hr {
+    border-color: #D5CBE7 !important;
+}
+
+/* ALERTS */
+
+div[data-testid="stAlert"] {
+    border-radius: 14px;
+}
+
+/* FOOTER */
+
+.footer {
+    color: #75698C;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #B6A0D8;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #EDE8F6;
+}
